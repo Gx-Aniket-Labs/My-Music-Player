@@ -1,83 +1,102 @@
-# 🎵 My Music Player — Premium Music Experience
+<h1 align="center">🎧 My Music Player</h1>
+
+<h3 align="center">Your Music. Your Vibe.</h3>
 
 <p align="center">
-
-  **Your Music. Your Vibe.**
-
-  A modern, responsive and interactive music player built with Next.js.
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Premium+Music+Experience;Modern+Next.js+Architecture;Smooth+Animations+%26+Interactions;Built+for+Music+Lovers" alt="Typing Animation" />
-
+  A modern, elegant and responsive music player built with Next.js.
+  <br />
+  Designed for music lovers and powered by an open-source community.
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Premium+Music+Experience;Built+with+Next.js;Smooth+Animations+%26+Interactions;Your+Music.+Your+Vibe." alt="Typing Animation" />
+</p>
 
-  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Open%20Source-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Community-Gx--Aniket--Labs-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Coming%20Soon-orange?style=flat-square" />
 </p>
 
 ---
 
-## 📦 About The Project
+## 📌 About The Project
 
-**My Music Player** is an upcoming open-source music player project developed under the **Gx-Aniket-Labs** community.
+**My Music Player** is an upcoming open-source community project developed under **Gx-Aniket-Labs**.
 
-The goal is to create a modern and visually appealing music player that provides a smooth listening experience with an elegant user interface, interactive controls, beautiful animations and a curated local music library.
+Our goal is to create a modern, interactive and user-friendly music player that delivers a premium listening experience with beautiful visuals, smooth animations and simple playback controls.
 
-Built using **Next.js, TypeScript and Tailwind CSS**, the application will play locally stored audio files without requiring a backend, database or external music streaming service.
+Built using **Next.js, TypeScript and Tailwind CSS**, this project will use locally stored audio files and the HTML5 Audio API.
+
+No backend. No database. Just music and a great user experience! 🎶
 
 ---
 
 ## ✨ Planned Features
 
-- 💎 **Premium UI/UX:** Modern dark interface with glassmorphism effects and beautiful visuals.
-- 🎵 **Local Music Library:** Play audio files stored directly inside the project's music folder.
-- 🎧 **Interactive Playlist:** Browse and select available tracks.
-- ▶️ **Audio Controls:** Play, Pause, Next and Previous.
-- 🔊 **Volume Control:** Adjust playback volume.
-- ⏩ **Progress Bar:** Seek and control music playback.
-- 🔀 **Shuffle & Repeat:** Shuffle tracks and repeat songs or playlists.
-- 🌈 **Dynamic Visual Effects:** Smooth animations and music-inspired visual elements.
-- 📱 **Responsive Design:** Optimized for desktop, tablet and mobile devices.
+| Feature | Description |
+|:---:|---|
+| 💎 Premium UI | Modern dark theme with glassmorphism effects |
+| 🎵 Music Library | Play locally stored music files |
+| 🎧 Playlists | Browse and manage available tracks |
+| ▶️ Audio Controls | Play, Pause, Next and Previous |
+| 🔊 Volume Control | Adjust audio volume |
+| ⏩ Progress Bar | Seek and control playback |
+| 🔀 Shuffle & Repeat | Shuffle tracks and repeat songs |
+| 🌈 Animations | Smooth transitions and visual effects |
+| 📱 Responsive Design | Optimized for desktop, tablet and mobile |
+| ❤️ Favorites | Save favourite tracks locally |
 
-*Note: Features are planned and will be implemented progressively.*
-
----
-
-## 🚀 Project Status
-
-![Status](https://img.shields.io/badge/Status-Planning%20%26%20Development%20Pending-orange?style=flat-square)
-
-This project is currently in the planning stage. Development, screenshots and live deployment will be added as the project progresses.
+<p align="center">
+  <i>All features are planned and will be implemented progressively.</i>
+</p>
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technology Stack
 
-| Purpose | Technology |
-|---|---|
-| Framework | Next.js |
-| Language | TypeScript |
-| UI Library | React |
-| Styling | Tailwind CSS |
-| UI Components | React Bits |
-| Animations | Framer Motion |
-| Audio Playback | HTML5 Audio API |
-| Icons | Lucide React |
-| Deployment | Vercel |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,tailwind,html,css,git,github" alt="Technology Stack" />
+</p>
+
+| Technology | Purpose |
+|:---|:---|
+| Next.js | Application framework |
+| React | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling and responsive layouts |
+| React Bits | Interactive UI components |
+| Framer Motion | Animations and transitions |
+| HTML5 Audio API | Audio playback |
+| Lucide React | Icons |
+| Vercel | Deployment |
 
 ---
 
-## 🎼 Music Library & Copyright
+## 🎼 Music Library & Copyright Policy
 
-Music will be stored locally inside the project.
+Music is an important part of this project. We respect artists, creators and copyright owners.
+
+All audio files included in this project will be:
+
+- Copyright-free or appropriately licensed.
+- Authorized for the intended use and redistribution.
+- Properly credited to their original creators wherever required.
+- Stored locally inside the project's `public/music/` directory.
+
+### 📁 Music Directory
 
 ```text
 public/
+│
 ├── music/
 │   ├── song-1.mp3
 │   ├── song-2.mp3
@@ -89,18 +108,11 @@ public/
     └── cover-3.jpg
 ```
 
-**Music usage policy:**
-
-- Only copyright-free music or music with appropriate permission will be included.
-- Artists and original music sources will be credited wherever required.
-- Music will be selected from sources that permit the intended redistribution and hosting.
-- No unauthorized copyrighted songs will be distributed with this project.
-
-**Important:** The MIT License applies to the project's code, not automatically to music, artwork or other third-party assets. Each asset remains subject to its own license.
+**Important:** The MIT License covers the project's code only. Music, album artwork and other third-party assets retain their respective licenses and usage conditions.
 
 ---
 
-## 🗂️ Planned Project Structure
+## 🗂️ Project Structure
 
 ```text
 My-Music-Player/
@@ -122,8 +134,8 @@ My-Music-Player/
 │   │   ├── playlist/
 │   │   └── ui/
 │   │
-│   ├── hooks/
 │   ├── context/
+│   ├── hooks/
 │   ├── data/
 │   ├── lib/
 │   └── types/
@@ -137,15 +149,15 @@ My-Music-Player/
 
 ---
 
-## ⚙️ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
 Make sure you have installed:
 
-- Node.js
+- [Node.js](https://nodejs.org/)
 - npm or pnpm
-- Git
+- [Git](https://git-scm.com/)
 
 ### Installation
 
@@ -155,7 +167,7 @@ Make sure you have installed:
 git clone https://github.com/Gx-Aniket-Labs/My-Music-Player.git
 ```
 
-**2. Navigate to the project**
+**2. Navigate to the project directory**
 
 ```bash
 cd My-Music-Player
@@ -173,78 +185,105 @@ npm install
 npm run dev
 ```
 
-**5. Open in your browser**
+**5. Open your browser**
 
 ```text
 http://localhost:3000
 ```
 
-*Installation instructions will become applicable once the initial project code is published.*
+<p align="center">
+  <i>Setup instructions will be applicable once the initial source code is published.</i>
+</p>
 
 ---
 
-## 🖼️ Screenshots
+## 🖼️ Screenshots & Preview
 
-Coming soon! Screenshots will be added after the first version of the application is developed.
+<p align="center">
+  <img src="https://placehold.co/900x450/111827/00F7FF?text=MY+MUSIC+PLAYER+%7C+COMING+SOON" width="90%" alt="My Music Player Preview Coming Soon" />
+</p>
+
+<p align="center">
+  <b>🚧 Preview Coming Soon!</b>
+  <br />
+  Screenshots will be added after the first UI release.
+</p>
 
 ---
 
-## 🔮 Future Improvements
+## 🛣️ Development Roadmap
 
-- 🎨 More premium UI animations and visual effects.
-- 🎙️ Real-time audio visualizer using Web Audio API.
-- 💾 Save playlists and user preferences using localStorage.
-- ❤️ Favourite songs functionality.
-- 🔍 Music search and filtering.
-- 🎵 Additional properly licensed music collections.
+- [ ] Initialize Next.js project.
+- [ ] Design premium music player interface.
+- [ ] Integrate React Bits components.
+- [ ] Implement local music library.
+- [ ] Develop audio playback controls.
+- [ ] Add playlists and favourites.
+- [ ] Implement shuffle and repeat.
+- [ ] Add responsive mobile design.
+- [ ] Add music visualizer.
+- [ ] Test and deploy the application.
 
 ---
 
 ## 🤝 Contributing
 
-My Music Player is planned as an open-source community project under **Gx-Aniket-Labs**.
+<p align="center">
+  <b>Contributions are always welcome! ❤️</b>
+</p>
 
-We welcome developers, designers and music enthusiasts to contribute.
+My Music Player is planned as a community-driven open-source project under **Gx-Aniket-Labs**.
 
-Once development begins, contributors will be able to:
+Developers, designers and music enthusiasts are welcome to contribute.
 
-1. Fork the repository.
-2. Create a new feature branch.
-3. Make their changes.
-4. Submit a Pull Request.
-5. Help improve the project.
+### How to Contribute
 
-Please check `CONTRIBUTING.md` for contribution guidelines when available.
+1. Fork this repository.
+2. Create your feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Push your branch.
+6. Open a Pull Request.
+
+```bash
+git checkout -b feature/your-feature-name
+
+git add .
+
+git commit -m "Add: your feature"
+
+git push origin feature/your-feature-name
+```
+
+Please ensure that any music or artwork you contribute has appropriate permissions and licensing.
 
 ---
 
 ## 👨‍💻 Project Maintainer
 
-**Aniket Sundriyal**
+<h3 align="center">Aniket Sundriyal</h3>
 
 <p align="center">
-
   <a href="https://github.com/GxAniket">
     <img src="https://img.shields.io/badge/GitHub-GxAniket-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
   <a href="https://aniket-portfolio-react.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-
   <a href="https://www.linkedin.com/in/aniket-sundriyal">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-
 </p>
 
 ---
 
 ## ⭐ Show Your Support
 
-If you like this project, consider giving the repository a ⭐ on GitHub.
-
-Your support and contributions help the community grow!
+<p align="center">
+  If you like this project, consider giving it a ⭐ on GitHub.
+  <br />
+  Your support motivates us to build something amazing!
+</p>
 
 ---
 
@@ -252,14 +291,16 @@ Your support and contributions help the community grow!
 
 This project is intended to be released under the **MIT License**.
 
-See the `LICENSE` file for details.
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
 <p align="center">
-
-  **Built with ❤️ by Gx-Aniket-Labs Community**
-
-  *Your Music. Your Vibe.*
-
+  <b>🎵 My Music Player</b>
+  <br />
+  Your Music. Your Vibe.
+  <br /><br />
+  <b>Built with ❤️ by Gx-Aniket-Labs Community</b>
+  <br />
+  <sub>© 2026 Gx-Aniket-Labs. All Rights Reserved.</sub>
 </p>
